@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "rivalry_and_tactics",
+    "version": "${version}",
+    "name": "Rivalry & Tactics",
+    "description": "A dynamic combat evolution system where mobs develop rivalries, coordinate tactically, and adapt to player behavior.",
+    "authors": [
+        "Developer"
+    ],
+    "contact": {
+        "homepage": "",
+        "sources": ""
+    },
+    "license": "MIT",
+    "icon": "assets/rivalry_and_tactics/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.rivalryandtactics.RivalryAndTactics"
+        ]
+    },
+    "mixins": [
+        "rivalry_and_tactics.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.15.6",
+        "minecraft": "~1.20.1",
+        "java": ">=17",
+        "fabric-api": "*"
+    }
+}
